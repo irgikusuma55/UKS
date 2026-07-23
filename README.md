@@ -59,15 +59,31 @@ A web-based School Health Unit (UKS) Management System developed using **PHP Nat
 
 > Add screenshots here.
 
-Example:
+## 📸 Screenshots
 
-```
-assets/images/dashboard.png
-assets/images/student.png
-assets/images/report.png
-```
+### Dashboard
+![Dashboard](assets/img/dashboard.png)
 
----
+### Data Siswa
+![Data Siswa](assets/img/data%20siswa.png)
+
+### Kunjungan
+![Kunjungan](assets/img/kunjungan.png)
+
+### Data Guru
+![Data Guru](assets/img/data%20guru.png)
+
+### Manajemen Obat
+![Manajemen Obat](assets/img/manajemen%20obat.png)
+
+### Riwayat
+![Riwayat](assets/img/riwayat.png)
+
+### Dokter Kecil
+![Dokcil](assets/img/dokcil.png)
+
+### Laporan
+![Laporan](assets/img/laporan.png)
 
 ## 📂 Project Structure
 
